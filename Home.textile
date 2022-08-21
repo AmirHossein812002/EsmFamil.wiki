@@ -1,0 +1,5 @@
+Welcome to the EsmFamil wiki!
+EsmFamil is an Iranian game in which one player select a letter and all players should write a word that is starts with that letter in several categories of words such as animal, first name, flower, etc. 
+The turn will end when a player ends writing words in all categories or time's up.
+The categories and the way of playing will be selected by the host and the selecting of letter will turn among players.
+This project is coded in java and is using socket programming in java.
